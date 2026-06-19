@@ -1,16 +1,17 @@
-## Hi there 👋
+## WA MARK — AI-Powered WhatsApp Marketing & CRM
 
-<!--
-**appwamarkin-art/appwamarkin-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+WA MARK is an AI-powered WhatsApp marketing and CRM platform — bulk broadcasts, AI chatbots and WhatsApp Flows, and a shared team inbox on the official WhatsApp Business API.
 
-Here are some ideas to get you started:
+Website: https://wamark.in
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What WA MARK does
+- Bulk WhatsApp broadcasts and campaigns with Meta-approved templates
+- - AI chatbots, WhatsApp Flows and a no-code automation builder
+  - - Shared multi-agent team inbox on the official WhatsApp Business API
+    - - Built-in CRM: contacts, tags, segments and lifecycle stages
+      - - Developer REST API and WhatsApp OTP
+       
+        - Categories: WhatsApp Marketing, Marketing Automation, CRM, SaaS, AI Chatbots
+       
+        - Learn more at https://wamark.in
+        - 
